@@ -8,8 +8,8 @@ rules:
     override:
       - { if: "claude/code_review = pass AND pr/opened_by = bot:renovate", verdict: { claude: approves, seats: 0 } }
       - { if: "claude/code_review = pass", verdict: { claude: approves, seats: 1 } }
-  - purpose: "Nobody can dismiss a Code Review finding on a pull request that changes the review rules themselves."
-    paths: ["**/.claude/**", "**/REVIEW.md", "**/.gitattributes", "**/.gitmodules"]
+  - purpose: "Nobody can dismiss a Code Review finding on a pull request that changes the review rules, the instructions the review reads, or CI workflows. This rule changes no approvals."
+    paths: ["**/.claude/**", "**/REVIEW.md", "**/.gitattributes", "**/.gitmodules", "**/AGENTS.md", "**/CLAUDE.md", "**/CLAUDE.local.md", "**/.claudeignore", "docs/agents/**", ".github/workflows/**"]
     findings: { resolution: nobody }
   - purpose: "Changes to the review rules, agent instructions, code owners, the Renovate config or the CodeBuild pipeline take two people."
     paths:
