@@ -5,7 +5,7 @@
   "description": "A web component for displaying Topsort banner ads.",
   "type": "module",
   "author": "Topsort",
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@12.26.0",
   "repository": {
     "url": "https://github.com/Topsort/banners.js"
   },
@@ -83,11 +83,5 @@
       "path": "dist/banners.mjs",
       "limit": "15 kB"
     }
-  ],
-  "pnpm": {
-    "overrides": {
-      "brace-expansion": ">=2.0.2",
-      "postcss": "^8.5.10"
-    }
-  }
+  ]
 }

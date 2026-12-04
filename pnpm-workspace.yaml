@@ -1,0 +1,5 @@
+allowBuilds:
+  "@parcel/watcher": false
+overrides:
+  brace-expansion: ">=2.0.2"
+  postcss: ^8.5.10
