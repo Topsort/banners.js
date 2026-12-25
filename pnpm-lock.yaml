@@ -628,8 +628,8 @@ packages:
     peerDependencies:
       size-limit: 14.3.0
 
-  '@stencil/core@4.45.7':
-    resolution: {integrity: sha512-YX7ijMiu/yckfW3FVCG18mbxmOXuKgzZQblE2wx/iWbelwozycvm+j9Sar4xG2rldeFzmaUPtzeHdjbNR3YfNw==}
+  '@stencil/core@4.45.8':
+    resolution: {integrity: sha512-DRb4P6+RaFATfxRcG0n1FgW3l2gCXEP+fKCKdIncf09JnVYEPfsdvaewb3JyRMI5ruN7E2db+Qtj0ZnifJBUFQ==}
     engines: {node: '>=16.0.0', npm: '>=7.10.0'}
     hasBin: true
 
@@ -1076,8 +1076,8 @@ packages:
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
-  magic-string@1.5.2:
-    resolution: {integrity: sha512-2qRBu+k3e4ZLm5+37y3SCuyZTKnb0wu+yl31AHzCOS18Ys4KU4KRhcVb07LEGwiU7biGuHR1Bc6bWlovOUByaA==}
+  magic-string@1.5.3:
+    resolution: {integrity: sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==}
 
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
@@ -1814,7 +1814,7 @@ snapshots:
     dependencies:
       size-limit: 14.3.0
 
-  '@stencil/core@4.45.7':
+  '@stencil/core@4.45.8':
     optionalDependencies:
       '@rollup/rollup-darwin-arm64': 4.44.0
       '@rollup/rollup-darwin-x64': 4.44.0
@@ -1825,9 +1825,9 @@ snapshots:
       '@rollup/rollup-win32-arm64-msvc': 4.44.0
       '@rollup/rollup-win32-x64-msvc': 4.44.0
 
-  '@stencil/sass@3.3.4(@stencil/core@4.45.7)':
+  '@stencil/sass@3.3.4(@stencil/core@4.45.8)':
     dependencies:
-      '@stencil/core': 4.45.7
+      '@stencil/core': 4.45.8
       sass-embedded: 1.109.0
 
   '@tybys/wasm-util@0.10.5':
@@ -1937,7 +1937,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
-      magic-string: 1.5.2
+      magic-string: 1.5.3
     optionalDependencies:
       vite: 8.3.7(@types/node@26.6.11)(sass-embedded@1.109.0)(sass@1.109.0)
 
@@ -2178,7 +2178,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magic-string@1.5.2:
+  magic-string@1.5.3:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -2388,8 +2388,8 @@ snapshots:
 
   skeleton-webcomponent-loader@3.0.0:
     dependencies:
-      '@stencil/core': 4.45.7
-      '@stencil/sass': 3.3.4(@stencil/core@4.45.7)
+      '@stencil/core': 4.45.8
+      '@stencil/sass': 3.3.4(@stencil/core@4.45.8)
 
   source-map-js@1.3.0: {}
 
@@ -2524,7 +2524,7 @@ snapshots:
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
-      magic-string: 1.5.2
+      magic-string: 1.5.3
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
